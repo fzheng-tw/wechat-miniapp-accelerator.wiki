@@ -1,0 +1,1 @@
+* You cannot overwrite the styles of a component in a page. 
