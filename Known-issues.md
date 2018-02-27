@@ -1,1 +1,1 @@
-* You cannot overwrite the styles of a component in a page. 
+* You cannot overwrite the styles of a component in either a page or in a parent component.
